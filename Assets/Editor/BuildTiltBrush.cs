@@ -1363,6 +1363,10 @@ static class BuildTiltBrush
             }
             else
             {
+                // Space Pro exposes camera passthrough through XR_FB_passthrough.
+                // The environment prefab submits it as a composition underlay.
+                EnableRequiredFeature<OpenXR.Extensions.FBPassthrough>(settings);
+                EnableRequiredFeature<UnityEngine.XR.OpenXR.Features.CompositionLayers.OpenXRCompositionLayersFeature>(settings);
                 // The Android XR package disables this in the normal Editor configuration.
                 // Preserve foveation for other Android OpenXR builds independently of that default.
                 EnableRequiredFeature<UnityEngine.XR.OpenXR.Features.FoveatedRenderingFeature>(settings);

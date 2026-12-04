@@ -423,7 +423,8 @@ namespace TiltBrush
                 return false;
             }
             FBPassthrough feature = settings.GetFeature<FBPassthrough>();
-            return feature != null && feature.enabled;
+            return feature != null && feature.enabled &&
+                OpenXRRuntime.IsExtensionEnabled("XR_FB_passthrough");
         }
 
         // -------------------------------------------------------------------------------------------- //
