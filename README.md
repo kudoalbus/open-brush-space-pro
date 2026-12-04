@@ -1,5 +1,7 @@
 # Open Brush - Art From All Angles
 
+**PICO Space Pro community build** · [English](docs/pico-space-pro/README.md) · [简体中文](docs/pico-space-pro/README.zh-CN.md)
+
 ![Current Version](https://img.shields.io/github/v/release/icosa-foundation/open-brush)
 ![Prerelease Version](https://img.shields.io/github/v/release/icosa-foundation/open-brush?include_prereleases&label=prerelease)
 [![Crowdin](https://badges.crowdin.net/openbrushapp/localized.svg)](https://crowdin.com/project/openbrushapp)
